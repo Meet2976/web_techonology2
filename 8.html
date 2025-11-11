@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Marwadi University – Official Site</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body { padding-top: 56px; background-color: #f8f9fa; font-family: "Segoe UI", sans-serif; }
+
+      .navbar { background-color: #00897b !important; }
+
+      .hero {
+        background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+        color: #fff;
+        text-align: center;
+        padding: 100px 20px;
+      }
+
+      .hero h1 {
+        text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+      }
+
+      .gallery img {
+        width: 100%;
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+      }
+
+      .gallery img:hover {
+        transform: scale(1.05);
+      }
+
+      .recruiters img {
+        width: 90px;
+        height: auto;
+        margin: 12px;
+        filter: grayscale(30%);
+        transition: 0.3s;
+      }
+
+      .recruiters img:hover {
+        filter: none;
+        transform: scale(1.1);
+      }
+
+      footer {
+        background-color: #00695c;
+      }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="#">Marwadi University</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li>
+            <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li>
+            <li class="nav-item"><a class="nav-link" href="#pso">Outcomes</a></li>
+            <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Welcome to Marwadi University</h1>
+        <p class="lead">A campus of creativity, innovation, and global learning.</p>
+      </div>
+    </section>
+
+    <section id="vision" class="py-5 bg-light">
+      <div class="container text-center">
+        <h2 class="mb-3 text-teal">Our Vision</h2>
+        <p>To become a global leader in education and research, driving innovation and sustainability for the future.</p>
+      </div>
+    </section>
+
+    <section id="mission" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Our Mission</h2>
+        <ul class="list-group list-group-flush mx-auto" style="max-width:700px;">
+          <li class="list-group-item">Deliver transformative education and promote lifelong learning.</li>
+          <li class="list-group-item">Encourage innovation through collaborative research and projects.</li>
+          <li class="list-group-item">Develop responsible citizens with strong moral and social values.</li>
+          <li class="list-group-item">Engage industries and global partners for practical learning experiences.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="pso" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">Program Outcomes</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title text-teal">Outcome 1</h5>
+                <p>Apply engineering and scientific principles to solve complex challenges with innovative thinking.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title text-teal">Outcome 2</h5>
+                <p>Communicate effectively and work ethically in multidisciplinary professional environments.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Courses We Offer</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 text-center shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title text-teal">B.Tech in Computer Engineering</h5>
+                <p>Focuses on modern technologies like AI, Blockchain, and Cloud Computing.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 text-center shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title text-teal">BBA in Management</h5>
+                <p>Designed to prepare future leaders with business insight and global awareness.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 text-center shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title text-teal">MCA - Computer Applications</h5>
+                <p>Advanced program focusing on software design, innovation, and entrepreneurship.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4">Campus Life & Events</h2>
+        <div class="row g-3 gallery">
+          <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=600&q=80" alt="Event 1"></div>
+          <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="Event 2"></div>
+          <div class="col-sm-6 col-md-4"><img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=600&q=80" alt="Event 3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="recruiters" class="py-5">
+      <div class="container text-center">
+        <h2 class="mb-4">Our Top Recruiters</h2>
+        <div class="d-flex flex-wrap justify-content-center recruiters">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Tata_Consultancy_Services_Logo.svg" alt="TCS">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Infosys_logo.svg" alt="Infosys">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Wipro_Primary_Logo_Color_RGB.svg" alt="Wipro">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Accenture.svg" alt="Accenture">
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-white text-center py-3">
+      <p class="mb-0">&copy; 2025 Marwadi University. Designed for learning purposes.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
